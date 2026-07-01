@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Company</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{line-height:1.6;}
+header{
+    position:fixed;width:100%;top:0;
+    background:#0a2540;color:white;
+    display:flex;justify-content:space-between;
+    padding:15px 40px;z-index:1000;
+}
+nav a{color:white;margin:0 15px;text-decoration:none;}
+nav a:hover{color:#00bcd4;}
+section{padding:80px 40px;text-align:center;}
+.hero{
+    height:100vh;color:white;
+    display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');
+    background-size:cover;
+}
+.hero h1{font-size:50px;}
+.btn{background:#00bcd4;padding:10px 20px;color:white;text-decoration:none;border:none;}
+.services,.portfolio,.team,.pricing{background:#f4f4f4;}
+.card{
+    display:inline-block;width:280px;
+    margin:15px;padding:20px;
+    background:white;box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+img{width:100%;height:200px;object-fit:cover;}
+.faq-item{margin:10px;text-align:left;}
+.faq-question{cursor:pointer;background:#ddd;padding:10px;}
+.faq-answer{display:none;padding:10px;background:#f9f9f9;}
+footer{background:#0a2540;color:white;padding:20px;}
+form input, form textarea{
+    width:80%;padding:10px;margin:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>ProCompany</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#team">Team</a>
+<a href="#pricing">Pricing</a>
+<a href="#faq">FAQ</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div>
+<h1>We Build Professional Solutions</h1>
+<p>Your success is our mission</p>
+<a href="#contact" class="btn">Start Now</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p>We are a professional company delivering high-quality services to help businesses grow and succeed in the modern world.</p>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+<h2>Services</h2>
+<div class="card"><h3>Web Design</h3><p>Modern websites</p></div>
+<div class="card"><h3>SEO</h3><p>Rank your business</p></div>
+<div class="card"><h3>Marketing</h3><p>Grow fast</p></div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+<h2>Our Work</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f"><p>Project 1</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71"><p>Project 2</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d"><p>Project 3</p></div>
+</section>
+
+<!-- TEAM -->
+<section class="team" id="team">
+<h2>Our Team</h2>
+<div class="card"><img src="https://randomuser.me/api/portraits/men/1.jpg"><p>CEO</p></div>
+<div class="card"><img src="https://randomuser.me/api/portraits/women/2.jpg"><p>Designer</p></div>
+<div class="card"><img src="https://randomuser.me/api/portraits/men/3.jpg"><p>Developer</p></div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+<h2>Pricing</h2>
+<div class="card"><h3>Basic</h3><p>$50</p></div>
+<div class="card"><h3>Standard</h3><p>$100</p></div>
+<div class="card"><h3>Premium</h3><p>$200</p></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+<h2>Testimonials</h2>
+<p>"Great service!"</p>
+<p>"Highly recommend!"</p>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+<h2>FAQ</h2>
+<div class="faq-item">
+<div class="faq-question">What do you offer?</div>
+<div class="faq-answer">We offer web and business solutions.</div>
+</div>
+<div class="faq-item">
+<div class="faq-question">How to contact?</div>
+<div class="faq-answer">Use the contact form below.</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Name" required><br>
+<input type="email" placeholder="Email" required><br>
+<textarea placeholder="Message"></textarea><br>
+<button class="btn">Send</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 ProCompany</p>
+</footer>
+
+<script>
+// FAQ toggle
+document.querySelectorAll(".faq-question").forEach(q=>{
+    q.addEventListener("click",()=>{
+        let ans=q.nextElementSibling;
+        ans.style.display = ans.style.display==="block"?"none":"block";
+    });
+});
+</script>
+
+</body>
+</html>

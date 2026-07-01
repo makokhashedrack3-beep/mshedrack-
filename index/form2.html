@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Form</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #eef2f7;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0d1b2a;
+      color: white;
+    }
+
+    header h2 {
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: #e0e1dd;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e91616;
+    }
+
+    /* Form Section */
+    .form-section {
+      margin-top: 100px;
+      display: flex;
+      justify-content: center;
+      padding:30px;
+    }
+
+    .form-container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 800px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0d1b2a;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #f10e0e;
+      outline: none;
+      box-shadow:0 0 30px rgba(224, 15, 15, 0.438);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #0077b6, #0096c7);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #005f8f, #0077b6);
+    }
+
+    /* Footer */
+    footer {
+      background: #0d1b2a;
+      color: #e0e1dd;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .form-container {
+        padding: 20px;
+      }
+    }
+    h3{
+      color: #005f8f;
+      font-size-adjust: 5px;
+
+    }
+    h1{
+      color: #0aee56;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2>MySite</h2>
+    <nav>
+      <a href="#"><a href="nationality.html">Home</a></a>
+      <a href="#"><a href="form2.html">Apply</a></a>
+      <a href="#"><a href="contact.html">Contact</a></a>
+    </nav>
+  </header>
+
+  <!-- Form Section -->
+  <section class="form-section">
+    <div class="form-container">
+      <h1>Application Form</h1>
+      <form>
+        <input type="text" placeholder="Full Name" required />
+        <h4>Date Of Birth</h4>
+        <input type="date" placeholder="D.O.B"required/>
+        <input type="text" placeholder="Gender" required/>
+        <input type="email" placeholder="Email Address" required />
+        <input type="tel" placeholder="Phone Number" required />
+
+        <select required>
+          <option value="">Select Course</option>
+          <option>Web Development</option>
+          <option>Computer Science</option>
+          <option>Information Technology</option>
+          <option>Software Development</option>
+          <option>Education in Physics</option>
+          <option>Human Resource Management</option>
+          <option>Phyamacy</option>
+          <option>School of Law</option>
+          <option>Education in Biology</option>
+          <option>Nursing</option>
+          <option>Primary Teaching</option>
+          <option >Business Managment</option>
+          <option>Tourism and Hospitality Managment</option>
+          <option>Digital Marketing</option>
+          
+          <option>Civil Engineering</option>
+
+
+
+
+          <option>Others</option>
+        </select>
+        <h1>Upload  your details</h1>
+        <h3>A LEVEL CERTIFICATE / IT'S EQUAVALANT</h3>
+       <input type="file">
+       <h3>O LEVEL PASSLIP</h3>
+       <input type="file">
+       <h3>P.7 PASSLIP</h3>
+       <input type="file">
+
+        <textarea rows="4" placeholder="Why do you want to apply?"></textarea>
+       <input type="reset">
+        <button type="submit"><a href="email" id="makokhashedrack3@gmail.com">Submit Application</a></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>℗ 2026 ℗ MAKOKHA SHEDRACK  |YOU ARE  ALL WELCOME</p>
+    <ul>
+    <ol><a href="#">Apply</a></ol>
+    <ol><a href="#">Home</a></ol>
+    <ol><a href="#">Contact</a></ol>
+    </ul>
+  </footer>
+
+</body>
+</html>

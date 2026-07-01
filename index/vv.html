@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Name</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #0a2540;
+            color: white;
+            padding: 15px 50px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00bcd4;
+            border: red;
+            padding: 20px;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(230, 21, 21, 0.6), rgba(39, 29, 184, 0.6)),
+                        url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            font-size: 18px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #00bcd4;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #0097a7;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 50px;
+            text-align: center;
+        }
+
+        .services {
+            background: #f4f4f4;
+        }
+
+        .service-box {
+            display: inline-block;
+            width: 300px;
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* CONTACT */
+        form input, form textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0a2540;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>MyCompany</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+        <div>
+            <h2>Welcome to Our Company</h2>
+            <p>We provide professional solutions for your business</p>
+            <a href="#contact" class="btn">Get Started</a>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+            <h3>SHEDRACK</h3>
+            <p>Modern and responsive websites.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Marketing</h3>
+            <p>Grow your business with smart strategies.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Consulting</h3>
+            <p>Professional advice for success.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are a company dedicated to delivering high-quality services and building long-term relationships with our clients.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea rows="5" placeholder="Your Message"></textarea><br>
+            <button class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 MyCompany. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
